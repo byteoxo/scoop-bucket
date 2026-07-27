@@ -1,32 +1,32 @@
 {
-    "version": "1.9.0",
-    "description": "Terminal-based crypto futures/spot price ticker supporting Binance and Gate.io",
-    "homepage": "https://github.com/byteoxo/crypto-ticker",
-    "license": "MIT",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/byteoxo/crypto-ticker/releases/download/v1.9.0/crypto-ticker_windows_amd64.zip",
-            "hash": "bacb48f54ec65d2b271301a76b829095a0c8dccc66506bb6c3394993856a6b4d"
-        }
-    },
-    "bin": [
-        "crypto-ticker.exe",
-        [
-            "crypto-ticker.exe",
-            "crypto"
-        ]
-    ],
-    "checkver": {
-        "github": "https://github.com/byteoxo/crypto-ticker"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/byteoxo/crypto-ticker/releases/download/v$version/crypto-ticker_windows_amd64.zip"
-            }
-        },
-        "hash": {
-            "url": "https://github.com/byteoxo/crypto-ticker/releases/download/v$version/checksums.txt"
-        }
+  "version": "1.9.1",
+  "description": "Terminal-based crypto futures/spot price ticker supporting Binance and Gate.io",
+  "homepage": "https://github.com/byteoxo/crypto-ticker",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/byteoxo/crypto-ticker/releases/download/v1.9.1/crypto-ticker_windows_amd64.zip",
+      "hash": "13bb923ccd655825e8ffe0efdc25836bc1cc4a7d1f19575a3de2ad4a15571898"
     }
+  },
+  "bin": [
+    "crypto-ticker.exe",
+    [
+      "crypto-ticker.exe",
+      "crypto"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/byteoxo/crypto-ticker"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/byteoxo/crypto-ticker/releases/download/v$version/crypto-ticker_windows_amd64.zip"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/byteoxo/crypto-ticker/releases/download/v$version/checksums.txt"
+    }
+  }
 }
